@@ -1,0 +1,6 @@
+{
+  "name": "PageLens",
+  "description": "Upload a PDF file to instantly detect which pages contain images, inspect image locations and dimensions, and export page reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
