@@ -1,0 +1,5 @@
+pymupdf==2.2
+ctranslate2>=4.0
+sentencepiece
+sacremoses
+huggingface_hub

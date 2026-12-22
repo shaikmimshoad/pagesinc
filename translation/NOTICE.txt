@@ -1,0 +1,9 @@
+THIRD-PARTY COMPONENTS (verify licence texts before redistribution)
+- IndicTrans2 (AI4Bharat, IIT Madras) - MIT. Gala et al., "IndicTrans2: Towards High-Quality
+  and Accessible Machine Translation Models for all 22 Scheduled Indian Languages", TMLR 2023.
+- CTranslate2 int8 conversion: manasdutta04/indictrans2-en-indic-dist-200M-ct2 (Hugging Face) - MIT.
+- CTranslate2 (OpenNMT), SentencePiece (Google), sacremoses, huggingface_hub - downloaded by pip.
+- PyMuPDF (Artifex Software) - AGPL-3.0 or commercial licence. Open-sourcing this tool under
+  AGPL satisfies it; closed-source distribution needs an Artifex commercial licence.
+- Hind Siliguri font (Indian Type Foundry) - SIL Open Font License 1.1 (downloaded on first run).
+- glossary.csv: terms written for the PPTBuddy project; no third-party glossary included.
